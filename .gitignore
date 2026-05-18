@@ -1,0 +1,51 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+ Segredos locais (nunca versionar)
+.env
+.env.*
+!.env.example
+# Overrides pessoais do Spring (senhas/JWT reais de máquina)
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
+# Logs
+*.log
+logs/
+# SO
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Opcional: pasta do Cursor no projeto (se tiver regras locais)
+.cursor/
